@@ -29,6 +29,9 @@ def main():
             remove_entry(num)
             print(f'Removed content located at {num} this is your current table')
             list_entries()
+        
+        else:
+            pass
 
         uinput = user_input 
         words = user_input.split()
