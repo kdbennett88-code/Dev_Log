@@ -6,7 +6,7 @@ def main():
     initialize_database()
     print('Hey.. Whats new? Please be as precise as possible about the topic and description.')
     print()
-    time.sleep(1)
+    time.sleep(0.5)
     while True:
         #Assuming that no one else will use this program, I don't bother sanitizing the user input.. Bad habit that I need to just get used to performing.
 
