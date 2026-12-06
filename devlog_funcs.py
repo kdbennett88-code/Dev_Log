@@ -8,6 +8,7 @@ def clear_screen():
         os.system('cls')
     else: 
         os.system('clear')
+    print()
 
 def initialize_database():
     conn = sqlite3.connect('devlog.db')
@@ -17,6 +18,7 @@ def initialize_database():
     id INTEGER PRIMARY KEY AUTOINCREMENT, 
     content TEXT, 
     timestamp DATETIME)''')
+    print()
     conn.commit()
     conn.close()
 
@@ -25,6 +27,7 @@ def add_entry(content):
     conn = sqlite3.connect('devlog.db')
     cursor = conn.cursor()
     cursor.execute('INSERT INTO entries ( content, timestamp) VALUES (?,?)', (content, now))
+    print()
     conn.commit()
     conn.close()
 
@@ -43,5 +46,12 @@ def remove_entry(id):
     cursor = conn.cursor()
     cursor.execute('DELETE FROM entries WHERE id = ?', (id,))
     conn.commit()
+    print()
     conn.close()
 
+def help_me():
+    print()
+    print('clear : clears screen/console.')
+    print('quit or q : cleanly quits the journal application aka devlog.')
+    print('list or ls : will list all the current entries inside of the database.')
+    print()
