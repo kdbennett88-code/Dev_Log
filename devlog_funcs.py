@@ -55,4 +55,4 @@ def help_me():
     print('quit or q : cleanly quits the journal application aka devlog.')
     print('list or ls : will list all the current entries inside of the database.')
     print('remove or delete : This will allow you to enter an integer ID of the entry you want to remove')
-    print('Thank you')
+    print('Thank you, let me know if there is anything else I can do')
