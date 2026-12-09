@@ -8,7 +8,6 @@ def main():
     print()
     time.sleep(0.5)
     while True:
-        #Assuming that no one else will use this program, I don't bother sanitizing the user input.. Bad habit that I need to just get used to performing.
 
         utility = ['quit', 'q', 'clear', 'list', 'ls', 'remove', 'delete', 'help']
         user_input = input('> ')
