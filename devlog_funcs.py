@@ -50,9 +50,11 @@ def remove_entry(id):
     conn.close()
 
 def help_me():
-    print()
+    print('--------------------------------------')
     print('clear : clears screen/console.')
     print('quit or q : cleanly quits the journal application aka devlog.')
     print('list or ls : will list all the current entries inside of the database.')
     print('remove or delete : This will allow you to enter an integer ID of the entry you want to remove')
+    print()
     print('Thank you, let me know if there is anything else I can do')
+    print('---------------------------------------')
